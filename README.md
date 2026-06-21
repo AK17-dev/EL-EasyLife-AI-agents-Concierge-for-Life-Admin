@@ -1,4 +1,4 @@
-# EL ("easy") - Multi-Agent Personal Concierge
+# EL ("EasyLife") - Multi-Agent Personal Concierge
 
 EL is a secure, privacy-first multi-agent personal assistant built using Google's **Agent Development Kit (ADK)** in Python and powered by Gemini. 
 
